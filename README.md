@@ -11,7 +11,7 @@
   <p>
     <a href="https://github.com/raydeStar/sir-thaddeus/releases/latest"><strong>Download for Windows</strong></a>
     &nbsp;·&nbsp;
-    <a href="#three-minutes-to-private-ai">Quick Start</a>
+    <a href="docs/FIRST_RUN.md">First run</a>
     &nbsp;·&nbsp;
     <a href="#control-is-the-feature">How Control Works</a>
     &nbsp;·&nbsp;
@@ -31,6 +31,16 @@
     <img src="https://img.shields.io/badge/tools-MCP-C79239" alt="MCP tools" />
   </p>
 </div>
+
+## Try a local file
+
+[Download the Windows release](https://github.com/raydeStar/sir-thaddeus/releases/latest), extract the Windows x64 ZIP, and run `Launch Sir Thaddeus.cmd`. The [first-run guide](docs/FIRST_RUN.md) walks through connecting your model.
+
+Create `picnic.txt` containing “Bring two lanterns” in a folder you have allowed Sir Thaddeus to read. Ask **“What does picnic.txt say?”** With file reads set to **Ask**, review the requested path before allowing it. In the turn trace, look for the `file_read` call and compare its output with the note.
+
+[![A permission request in the Sir Thaddeus workspace](assets/images/permission-prompt.png)](assets/images/permission-flow-demo.gif)
+
+*This still comes from the recorded location and web-search example. Select it to watch the two decisions and the resulting answer.*
 
 ## At a glance
 
@@ -98,11 +108,7 @@ Most assistants ask for trust. Sir Thaddeus gives you a boundary you can inspect
 
 ![Permission, scoped action, and evidence flow in Sir Thaddeus](assets/svg/trust-flow.svg)
 
-<p align="center">
-  <img src="assets/images/permission-flow-demo.gif" alt="Sir Thaddeus asks before geolocation, asks again before web search, then reveals an evidence-backed answer" width="960" />
-</p>
-
-<p align="center"><sub>Actual Sir Thaddeus UI · deterministic Playwright capture · no simulated product screens</sub></p>
+[See the permission prompt](#try-a-local-file)
 
 ### Nothing vague. Nothing buried.
 
@@ -409,3 +415,5 @@ If something feels wrong, [open an issue](https://github.com/raydeStar/sir-thadd
 [Documentation](docs/README.md) · [First run](docs/FIRST_RUN.md) · [Architecture](docs/ARCHITECTURE_PUBLIC.md) · [Testing](docs/TESTING.md) · [Brand system](assets/BRAND.md) · [Roadmap](docs/ROADMAP.md) · [Changelog](CHANGELOG.md)
 
 Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow and [SECURITY.md](SECURITY.md) for vulnerability reporting. Sir Thaddeus is licensed under the [Apache License 2.0](LICENSE).
+
+[From Emberworks](https://github.com/raydeStar)

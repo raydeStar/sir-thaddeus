@@ -4,7 +4,7 @@ This package is a self-contained Windows build. You do not need to install the .
 
 ## Quick start: Download, Unzip, Run
 
-1. **Download** the release ZIP from the [Releases](https://github.com/raydeStar/sir-thaddeus/releases) page.
+1. **Download** the Windows x64 ZIP and matching checksum from the [latest release](https://github.com/raydeStar/sir-thaddeus/releases/latest).
 2. **Unzip** anywhere — you'll get one folder named `sir-thaddeus-win-x64-v…`.
 3. **Open** that folder and run `Thaddeus.Runtime.exe`.
 
@@ -46,7 +46,7 @@ subsequent launches (unless you chose a hosted provider like OpenAI).
 From PowerShell in the folder containing the ZIP:
 
 ```powershell
-Get-FileHash ".\sir-thaddeus-win-x64-v0.1.0.zip" -Algorithm SHA256
+Get-FileHash ".\sir-thaddeus-win-x64-v1.0.0-full.zip" -Algorithm SHA256
 ```
 
 Compare the hash with the value in the accompanying `.zip.sha256.txt` file.
